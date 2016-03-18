@@ -37,4 +37,8 @@ sudo ./cuda-linux64-rel-7.5.18-19867135.run
 ```
   cp Makefile.config.example Makefile.config
 ```
-  các thiết lập mặc định trong file config gần như sẽ hoạt động tốt, nhưng tốt nhất hgu
+  các thiết lập mặc định trong file config gần như sẽ hoạt động tốt, tùy trường hợp cần thay đổi một số thiết lập thì ta chỉnh trong file Makefile.config. Một số phần quan trọng trong file config được giải thích sau đây:
+```
+# CPU-only switch (uncomment to build without GPU support).
+# CPU_ONLY := 1
+```
