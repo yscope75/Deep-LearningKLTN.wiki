@@ -1,4 +1,5 @@
-## I. Cài đặt:
+## I. Giới thiệu: 
+## II. Cài đặt:
  Các thiết lập dưới đây dành cho ubuntu 15.10
 
 ###1. Cài đặt các gói thự viện cần thiết: 
@@ -24,10 +25,16 @@ sudo ./cuda-linux64-rel-7.5.18-19867135.run
 ```
   sudo apt-get install the python-dev
 ```
-###2. Biên dịch:
- Caffe có thể được biên dịch bởi cả make và cmake. Dưới đây là biên dịch bằng make:
+###2. Cài đặt caffe:
+ Tải caffe:
+ cd tới thư mục lưu và tải về bằng lệnh:
+ ```
+  git clone https://github.com/BVLC/caffe.git
+ ```
+ Biên dịch:
+  Caffe có thể được biên dịch bởi cả make và cmake. Dưới đây là biên dịch bằng make:
  - Copy file config mẫu
 ```
   cp Makefile.config.example Makefile.config
 ```
-  các thiết lập mặc định trong file config gần như sẽ hoạt động tốt, 
+  các thiết lập mặc định trong file config gần như sẽ hoạt động tốt, nhưng tốt nhất hgu
