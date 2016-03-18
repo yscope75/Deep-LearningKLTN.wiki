@@ -56,3 +56,12 @@ Việc build caffe trên ubuntu 15.10 sẽ gặp lỗi hdf5 naming với thông 
 ./include/caffe/util/hdf5.hpp:6:18: fatal error: hdf5.h: No such file or directory
 ```
 mặc dù thư viện libhdf5-serial-dev đã được cài đặt, ta khắc phục lỗi trên bằng cách chỉnh sửa dòng 
+```
+# Whatever else you find you need goes here.
+INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include
+LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib
+```
+thành 
+# Whatever else you find you need goes here.
+INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
+LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/
