@@ -1,5 +1,6 @@
 ## I. Cài đặt:
  Các thiết lập dưới đây dành cho ubuntu 15.10
+
 1. Cài đặt các gói thự viện cần thiết: 
 
  General dependencies
