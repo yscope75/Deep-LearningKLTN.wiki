@@ -5,6 +5,7 @@
 
 ###3. Kiến trúc các lớp của caffe framework 
   * Blob:
+
     Caffe lưu trữ và giao tiếp với dữ liệu thông qua các mảng 4 chiều gọi là blob,
   * Net
   * Layer
