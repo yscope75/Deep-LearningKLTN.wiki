@@ -26,12 +26,12 @@ sudo ./cuda-linux64-rel-7.5.18-19867135.run
   sudo apt-get install the python-dev
 ```
 ###2. Cài đặt caffe:
- Tải caffe:
+ *Tải caffe:
  cd tới thư mục lưu và tải về bằng lệnh:
  ```
   git clone https://github.com/BVLC/caffe.git
  ```
- Biên dịch:
+ *Biên dịch:
   Caffe có thể được biên dịch bởi cả make và cmake. Dưới đây là biên dịch bằng make:
  - Copy file config mẫu
 ```
@@ -65,3 +65,11 @@ thành
 # Whatever else you find you need goes here.
 INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/
+việc build trên ubuntu 15.10 với CUDA 7.5 sẽ xảy ra một lỗi nữa do CUDA không hỗ trợ biên dịch bằng gcc 4.10 trở lên do đó sẽ ném ra lỗi: 
+```
+ #error -- unsupported GNU version! gcc versions later than 4.9 are not supported!
+```
+Giải pháp tìm thấy ở thời điểm hiện tại là ép chạy bằng cách chú thích dòng trên trong file /usr/local/cuda/include/host_config.h 
+```
+//#error -- unsupported GNU version! gcc versions later than 4.9 are not supported!
+```
