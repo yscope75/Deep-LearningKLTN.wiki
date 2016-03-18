@@ -1,7 +1,7 @@
 ## I. Cài đặt:
  Các thiết lập dưới đây dành cho ubuntu 15.10
 
-1. Cài đặt các gói thự viện cần thiết: 
+###1. Cài đặt các gói thự viện cần thiết: 
 
  General dependencies
 ```
@@ -24,3 +24,5 @@ sudo ./cuda-linux64-rel-7.5.18-19867135.run
 ```
   sudo apt-get install the python-dev
 ```
+###2. Biên dịch:
+ Caffe có thể được biên dịch bởi cả make và cmake 
