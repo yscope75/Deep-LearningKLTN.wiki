@@ -50,3 +50,4 @@ CUDA_DIR := /usr/local/cuda
 # "sudo apt-get install nvidia-cuda-toolkit" then use this instead:
 # CUDA_DIR := /usr
 ```
+Đoạn trên đây là thiết lâp đường dẫn đến thư mục cài đặt CUDA. Thư mục cài đặt mặc định là /usr/local/cuda như thiết lập bên trên.
