@@ -74,3 +74,9 @@ Giải pháp tìm thấy ở thời điểm hiện tại là ép chạy bằng c
 ```
 //#error -- unsupported GNU version! gcc versions later than 4.9 are not supported!
 ```
+Sau khi đã chỉnh file config xong, ta chạy các lệnh sau để build caffe:
+```
+make clean 
+make all
+```
+Ta theo dõi các dòng lệnh chạy trên console để chắc chắn rằng không còn thông báo lỗi nào xảy ra 
