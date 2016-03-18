@@ -84,4 +84,8 @@ Sau khi đã chỉnh file config xong, ta chạy các lệnh sau để build caf
 make clean 
 make all
 ```
-Ta theo dõi các dòng lệnh chạy trên console để chắc chắn rằng không còn thông báo lỗi nào xảy ra 
+Ta theo dõi các dòng lệnh chạy trên console để chắc chắn rằng không còn thông báo lỗi nào xảy ra.Sau khi đã build xong caffe ta build và chạy bộ test caffe.
+```
+make test
+make runtest
+```
