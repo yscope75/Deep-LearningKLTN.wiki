@@ -1,6 +1,6 @@
 ## I. Giới thiệu: 
 ###1. Caffe là gì 
-
+ Caffe framework được phát triển bởi Berkeley Vision and Learning Center
 ###2. Tại sao phải sử dụng caffe
 ###3. Kiến trúc các lớp của caffe framework 
 ## II. Cài đặt:
