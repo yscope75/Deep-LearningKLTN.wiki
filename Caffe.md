@@ -1,6 +1,6 @@
 ## I. Giới thiệu: 
 ###1. Caffe là gì 
- Caffe framework được phát triển bởi Berkeley Vision and Learning Center ( BVLC ) và các động góp từ cộng đồng, được thiết kế để giúp các nhà nghiên cứu khởi tạo và nghiên cứu các Convulutional neural network (CNNs) và các Deep neural networks khác ( DNNs ) một cách dễ dàng, 
+ Caffe framework được phát triển bởi Berkeley Vision and Learning Center ( BVLC ) và các động góp từ cộng đồng, được thiết kế để giúp các nhà nghiên cứu khởi tạo và nghiên cứu các Convulutional neural network (CNNs) và các Deep neural networks khác ( DNNs ) một cách dễ dàng, Caffe framework cung cấp các mô hình state-of-the-art cho việc triển khai deep learning trong môi trường nghiên cứu và trong công nghiệp 
 ###2. Tại sao phải sử dụng caffe
 ###3. Kiến trúc các lớp của caffe framework 
 ## II. Cài đặt:
