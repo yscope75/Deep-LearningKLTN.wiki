@@ -51,3 +51,8 @@ CUDA_DIR := /usr/local/cuda
 # CUDA_DIR := /usr
 ```
 Đoạn trên đây là thiết lâp đường dẫn đến thư mục cài đặt CUDA. Thư mục cài đặt mặc định là /usr/local/cuda như thiết lập bên trên.
+Việc build caffe trên ubuntu 15.10 sẽ gặp lỗi hdf5 naming với thông báo: 
+```
+./include/caffe/util/hdf5.hpp:6:18: fatal error: hdf5.h: No such file or directory
+```
+mặc dù thư viện libhdf5-serial-dev đã được cài đặt, ta khắc phục lỗi trên bằng cách chỉnh sửa dòng 
