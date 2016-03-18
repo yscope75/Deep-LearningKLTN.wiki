@@ -42,3 +42,11 @@ sudo ./cuda-linux64-rel-7.5.18-19867135.run
 # CPU-only switch (uncomment to build without GPU support).
 # CPU_ONLY := 1
 ```
+Nếu muốn build caffe không dùng GPU thì ta bỏ chú thích dòng thứ 2 bên trên.
+```
+# CUDA directory contains bin/ and lib/ directories that we need.
+CUDA_DIR := /usr/local/cuda
+# On Ubuntu 14.04, if cuda tools are installed via
+# "sudo apt-get install nvidia-cuda-toolkit" then use this instead:
+# CUDA_DIR := /usr
+```
