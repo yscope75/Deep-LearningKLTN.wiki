@@ -1,5 +1,6 @@
 ## I. Giới thiệu: 
 ###1. Caffe là gì 
+
 ###2. Tại sao phải sử dụng caffe
 ###3. Kiến trúc các lớp của caffe framework 
 ## II. Cài đặt:
@@ -69,6 +70,7 @@ thành
 # Whatever else you find you need goes here.
 INCLUDE_DIRS := $(PYTHON_INCLUDE) /usr/local/include /usr/include/hdf5/serial/
 LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/hdf5/serial/
+```
 việc build trên ubuntu 15.10 với CUDA 7.5 sẽ xảy ra một lỗi nữa do CUDA không hỗ trợ biên dịch bằng gcc 4.10 trở lên do đó sẽ ném ra lỗi: 
 ```
  #error -- unsupported GNU version! gcc versions later than 4.9 are not supported!
