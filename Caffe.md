@@ -1,4 +1,7 @@
 ## I. Giới thiệu: 
+###1. Caffe là gì 
+###2. Tại sao phải sử dụng caffe
+###3. 
 ## II. Cài đặt:
  Các thiết lập dưới đây dành cho ubuntu 15.10
 
