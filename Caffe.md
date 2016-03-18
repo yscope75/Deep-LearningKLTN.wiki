@@ -7,6 +7,10 @@
 ####3.1 Lưu trữ dữ liệu:
   caffe lưu trữ và giao tiếp với dữ liệu thông qua các mảng 4 chiều gọi là blob, 
 ####3.2 Kiến trúc các lớp:
+  * Blob
+  * Net
+  * Layer
+  * Solver
 ## II. Cài đặt:
  Các thiết lập dưới đây dành cho ubuntu 15.10
 
