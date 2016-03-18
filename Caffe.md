@@ -30,3 +30,4 @@ sudo ./cuda-linux64-rel-7.5.18-19867135.run
 ```
   cp Makefile.config.example Makefile.config
 ```
+  các thiết lập mặc định trong file config gần như sẽ hoạt động tốt, 
