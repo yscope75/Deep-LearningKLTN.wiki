@@ -1,0 +1,25 @@
+## I. Cài đặt:
+ Các thiết lập dưới đây dành cho ubuntu 15.10
+1. Cài đặt các gói thự viện cần thiết: 
+
+ General dependencies
+```
+ sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf- compiler
+ sudo apt-get install --no-install-recommends libboost-all-dev
+```
+ Cài đặt CUDA Tool 
+```
+ cd ~
+wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run
+chmod +x cuda_7.5.18_linux.run
+./cuda_7.5.18_linux.run --extract=/home/$USER
+sudo ./cuda-linux64-rel-7.5.18-19867135.run
+```
+ Cài đặt ATLAS bằng lệnh
+```
+  sudo apt-get install libatlas-base-dev
+```
+ Cài đặt Python ( option nếu sử dụng wrapper python cua caffe )
+```
+  sudo apt-get install the python-dev
+```
