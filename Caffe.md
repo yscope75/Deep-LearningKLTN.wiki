@@ -100,4 +100,4 @@ make test
 make runtest
 ```
 Kiểm tra kết quả trong quá trình chạy test đảm bảo tất cả các test case đề pass như sau:
-![](http://imgur.com/qUyrRDg)
+![](http://i.imgur.com/qUyrRDg.png)
