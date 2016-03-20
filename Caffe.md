@@ -23,7 +23,7 @@
 ```
  Cài đặt CUDA Tool 
 
- Tải file cài đặt .deb từ trang [download ](https://developer.nvidia.com/cuda-downloads) cuda.
+ Tải file cài đặt cuda 7.5 dạng .deb từ trang [download ](https://developer.nvidia.com/cuda-downloads) cuda.
  Dùng các lệnh sau để cài đặt:
 ```
 sudo dpkg -i cuda-repo-ubuntu1504-7-5-local_7.5-18_amd64.deb 
