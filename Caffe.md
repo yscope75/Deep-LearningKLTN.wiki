@@ -2,7 +2,7 @@
 ###1. Caffe là gì 
  Caffe framework được phát triển bởi Berkeley Vision and Learning Center ( BVLC ) và các động góp từ cộng đồng, được thiết kế để giúp các nhà nghiên cứu khởi tạo và nghiên cứu các Convulutional neural network (CNNs) và các Deep neural networks khác ( DNNs ) một cách dễ dàng, Caffe framework cung cấp các mô hình state-of-the-art cho việc triển khai deep learning trong môi trường nghiên cứu và trong công nghiệp 
 ###2. Tại sao phải sử dụng caffe
-
+ 
 ###3. Kiến trúc các lớp của caffe framework 
   * Blob:
 
@@ -22,13 +22,15 @@
  sudo apt-get install --no-install-recommends libboost-all-dev
 ```
  Cài đặt CUDA Tool 
+
+ Tải file cài đặt .deb từ trang [download ](https://developer.nvidia.com/cuda-downloads) cuda.
+ Dùng các lệnh sau để cài đặt:
 ```
- cd ~
-wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run
-chmod +x cuda_7.5.18_linux.run
-./cuda_7.5.18_linux.run --extract=/home/$USER
-sudo ./cuda-linux64-rel-7.5.18-19867135.run
+sudo dpkg -i cuda-repo-ubuntu1504-7-5-local_7.5-18_amd64.deb 
+sudo apt-get update
+sudo apt-get install cuda
 ```
+
  Cài đặt ATLAS bằng lệnh
 ```
   sudo apt-get install libatlas-base-dev
