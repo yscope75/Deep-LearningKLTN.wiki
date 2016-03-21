@@ -8,7 +8,8 @@
 
     Blob là một wrapper các dữ liệu được truyền và xử lý trong caffe, và thực hiện "các tác vụ bên dưới" ( under the hood ) cung cấp khả năng đồng bộ hóa giữa CPU và GPU, Blob là một mảng N chiều được lưu dạng C-contiguous ( một block vùng nhớ lớn được cấp phát).
   caffe lưu trữ và giao tiếp dữ liệu sử dụng blob, blob cung sữ dụng unified memory ( unified memory tạo một vùng chứa dữ liệu được chia sẽ giữa CPU và GPU, nối cầu giữa CPU và GPU) interface để chưa dữ liệu. Dữ liệu là các tham số của mô hình, các batch hình ảnh (1), ....  
-  Trong việc biểu diễn lưu trữ dữ liệu trong xử lý các batch hình ảnh, blob là N x số kênh K x Chiều cao H x Chiều rộng W 
+  Trong việc biểu diễn lưu trữ dữ liệu trong xử lý các batch hình ảnh, blob là N x số kênh K x Chiều cao H x Chiều rộng W. Do vậy nếu xet một blob 4 chiều, giá trị tại chỉ số (n, k, h, w)  về mặt vật lý được xác định chỉ số ((n * K + k) * H + h) * W + w. Trong đó N là kích thước của batch data, k là số chiều yếu tố, vd đói với ảnh màu RGB thì K là 3. 
+  Chiều của các  blob lưu trữ các parameter của các mô hình phụ thuộc vào loại và thiết lập của các lớp ( layer ), Ví dụ một lớp convolution với 28x28 filter 
  
   * Net
   * Layer
