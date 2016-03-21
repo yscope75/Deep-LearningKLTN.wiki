@@ -114,3 +114,7 @@ make runtest
 ```
 Kiểm tra kết quả trong quá trình chạy test đảm bảo tất cả các test case đề pass như sau:
 ![](http://i.imgur.com/qUyrRDg.png)
+Nếu muốn dùng caffe wrapper cho python thì ta thự hiện lệnh sau để build interface pycaffe:
+```
+ make pycaffe
+```
