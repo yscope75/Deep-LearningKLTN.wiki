@@ -13,7 +13,14 @@
   Chiều của các  blob lưu trữ các parameter của các mô hình phụ thuộc vào loại và thiết lập của các lớp ( layer ), Ví dụ một lớp convolution với 6 filters, mỗi filter là một ma trận 5x5 và có 3 input thì blob là 6 x 3 x 5 x 5. 
  
   * Layer
-  Lớp là thành phần cốt lõi của mô hình mạng trong caffe, và cugn4 là đơn vị tính toán cơ sở. Có rất nhiều loại lớp được xây dựng sẵn trong caffe để xây dựng nên mạng trong nghiên cứu deep learning như: convolution filter, pool, take inner product, áp dụng các phi tuyến như rectified-linear hoặc là hàm sigmoid, 
+
+  Lớp là thành phần cốt lõi của mô hình mạng trong caffe, và cũng là đơn vị tính toán cơ sở. Có rất nhiều loại lớp được xây dựng sẵn trong caffe để xây dựng nên mạng trong nghiên cứu deep learning như: convolution filter, pool, take inner product, áp dụng các phi tuyến như rectified-linear và hàm sigmoid, và tính toán các losses (2) như soft max, hinge (3).
+                                ( image about layer from caffe hompage )
+   Mỗi lóp thực hiện 3 tính toán quan trọng là: setup, foward và backward
+    
+    - Setup: khởi tạo lớp và các kết nối của lớp
+    - forward: Nhận dữ liệu từ bên dưới tính toán kết quả đầu ra và gửi lên trên.
+    - backward: Cho các gradient wrt ở lớp output, tính gradient wrt ở lớp input và gửi xuống bên dưới, 
   * Net 
   * Solver
 
