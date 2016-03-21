@@ -20,7 +20,7 @@
     
     - Setup: khởi tạo lớp và các kết nối của lớp
     - forward: Nhận dữ liệu từ bên dưới tính toán kết quả đầu ra và gửi lên trên.
-    - backward: Cho các gradient wrt ở lớp output, tính gradient wrt ở lớp input và gửi xuống bên dưới, 
+    - backward: Nhận các gradient ở lớp output, tính gradient ở lớp input và gửi xuống bên dưới.
   * Net 
   * Solver
 
