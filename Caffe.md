@@ -6,7 +6,8 @@
 ###3. Kiến trúc các lớp của caffe framework 
   * Blob:
 
-    Caffe lưu trữ và giao tiếp với dữ liệu thông qua các mảng 4 chiều gọi là blob,
+    Blob là một wrapper các dữ liệu được truyền và xử lý trong caffe, và thực hiện "các tác vụ bên dưới" ( under the hood ) cung cấp khả năng đồng bộ hóa giữa CPU và GPU, Blob là một mảng N chiều được lưu dạng C-contiguous ( một block vùng nhớ lớn được cấp phát).
+ 
   * Net
   * Layer
   * Solver
